@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <title>Available Parking Spots</title>
+</head>
+<body>
+    {% include 'base.html' %}
+    <div class="container">
+        <h1>Available Parking Spots</h1>
+        <table>
+            <thead>
+                <tr>
+                    <th>Spot Number</th>
+                    <th>Status</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for spot in spots %}
+                <tr>
+                    <td>{{ spot.number }}</td>
+                    <td>{{ spot.status }}</td>
+                    <td>
+                        {% if spot.status == 'Available' %}
+                        <a href="{{ url_for('reserve_spot', spot_id=spot.id) }}">Reserve</a>
+                        {% else %}
+                        <span>Not Available</span>
+                        {% endif %}
+                    </td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+    <script src="{{ url_for('static', filename='js/scripts.js') }}"></script>
+</body>
+</html>
