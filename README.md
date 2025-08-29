@@ -1,12 +1,15 @@
-# ---------------------------------------------
-# Project: Vehicle Parking Application
-# Author: Krut369 (https://github.com/Krut369)
-# Repository: https://github.com/Krut369/vehicle_parking_app
-# ---------------------------------------------
+# Vehicle Parking Application 🚗🅿️
 
-# Vehicle Parking Application
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-## Demo Video
+**Author:** [Krut369](https://github.com/Krut369)
+**Repository:** [https://github.com/Krut369/vehicle\_parking\_app](https://github.com/Krut369/vehicle_parking_app)
+
+A web-based vehicle parking application built using **Flask**, allowing users to register, log in, and manage parking spots, while providing administrators with tools to manage users and parking lots.
+
+---
+
+## 🎥 Demo
 
 Below is a demonstration of the Vehicle Parking Application:
 
@@ -14,72 +17,99 @@ Below is a demonstration of the Vehicle Parking Application:
    Your browser does not support the video tag.
 </video>
 
-This project is a web-based vehicle parking application built using Flask. It allows users to register, log in, and manage their parking spots, while providing administrators with tools to manage users and parking lots.
+---
 
-## Project Structure
+## 🗂 Project Structure
 
 ```
 vehicle_parking_app/
-├── app.py                # Main entry point of the application
-├── models.py             # Data models for the application
-├── routes.py             # Route definitions for the application
-├── templates/            # HTML templates for rendering views
-│   ├── base.html         # Base template for other templates
-│   ├── login.html        # User login page
-│   ├── register.html     # User registration page
-│   ├── admin_dashboard.html # Admin dashboard for managing users and lots
-│   ├── user_dashboard.html  # User dashboard for viewing spots and account info
-│   ├── manage_lots.html  # Admin interface for managing parking lots
-│   ├── view_spots.html   # Page displaying available parking spots
-│   └── view_users.html   # Admin page for viewing registered users
-├── static/               # Static files (CSS, JS)
+├── app.py                   # Main entry point of the application
+├── models.py                # Data models for the application
+├── routes.py                # Route definitions for the application
+├── templates/               # HTML templates for rendering views
+│   ├── base.html            # Base template for other templates
+│   ├── login.html           # User login page
+│   ├── register.html        # User registration page
+│   ├── admin_dashboard.html # Admin dashboard
+│   ├── user_dashboard.html  # User dashboard
+│   ├── manage_lots.html     # Admin interface for managing parking lots
+│   ├── view_spots.html      # Page displaying available parking spots
+│   └── view_users.html      # Admin page for viewing registered users
+├── static/                  # Static files (CSS, JS)
 │   ├── css/
-│   │   └── style.css     # CSS styles for the application
+│   │   └── style.css        # CSS styles
 │   └── js/
-│       └── scripts.js    # JavaScript for client-side functionality
-├── database.db           # SQLite database file
-└── README.md             # Project documentation
+│       └── scripts.js       # JavaScript for client-side functionality
+├── database.db              # SQLite database
+└── README.md                # Project documentation
 ```
 
+---
 
-## Setup Instructions
+## ⚙️ Setup Instructions
 
-1. **Clone the repository:**
-   ```
-   git clone <repository-url>
-   cd vehicle_parking_app
-   ```
+### 1. Clone the repository
 
-2. **Install dependencies:**
-   It is recommended to use a virtual environment. You can create one and install the required packages using:
-   ```
-   python -m venv venv
-   source venv/bin/activate  # On Windows use `venv\Scripts\activate`
-   pip install -r requirements.txt
-   ```
+```bash
+git clone https://github.com/Krut369/vehicle_parking_app.git
+cd vehicle_parking_app
+```
 
-3. **Run the application:**
-   ```
-   python app.py
-   ```
+### 2. Install dependencies
 
-4. **Access the application:**
-   Open your web browser and go to `http://127.0.0.1:5000`.
+It is recommended to use a virtual environment:
 
+```bash
+python -m venv venv
+source venv/bin/activate        # On Windows: `venv\Scripts\activate`
+pip install -r requirements.txt
+```
 
-## Usage
+### 3. Run the application
 
-- Watch the demo video above for a quick overview of the application's features and user experience.
+```bash
+python app.py
+```
 
-- Users can register for an account, log in, and manage their parking spots.
-- Administrators can log in to access the admin dashboard, where they can manage users and parking lots.
+### 4. Access the application
 
+Open your browser and visit:
 
+```
+http://127.0.0.1:5000
+```
 
-## Credits & Contact
+---
 
-Project maintained by [Krut369](https://github.com/Krut369).
+## 📝 Features
 
-## License
+### For Users:
 
-This project is licensed under the MIT License. See the LICENSE file for more details.
+* Register and log in securely
+* View and manage your parking spots
+* Check availability of parking lots
+
+### For Administrators:
+
+* Access admin dashboard
+* Manage users and parking lots
+* Monitor parking spot usage
+
+---
+
+## 📫 Contact & Credits
+
+This project is maintained by [Krut369](https://github.com/Krut369).
+For questions, feedback, or contributions, feel free to open an issue or submit a pull request on GitHub.
+
+---
+
+## 📜 License
+
+This project is licensed under the **MIT License**. See the [LICENSE](LICENSE) file for details.
+
+---
+
+If you want, I can also **add badges for Python version, Flask, and build status** to make it look more professional and GitHub-ready.
+
+Do you want me to do that?
